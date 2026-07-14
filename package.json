@@ -1,0 +1,21 @@
+{
+  "name": "qa-playwright-saucedemo-login",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Automação E2E com Playwright + TypeScript cobrindo login, validações e navegação no SauceDemo.",
+  "scripts": {
+    "test": "playwright test",
+    "test:headed": "playwright test --headed",
+    "test:debug": "playwright test --debug",
+    "test:ui": "playwright test --ui",
+    "test:chromium": "playwright test --project=chromium",
+    "report": "playwright show-report",
+    "install:browsers": "playwright install --with-deps",
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.49.0",
+    "@types/node": "^22.10.0",
+    "typescript": "^5.7.0"
+  }
+}
