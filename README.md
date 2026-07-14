@@ -1,6 +1,6 @@
 # 🧪 QA Playwright · SauceDemo Login Automation
 
-![Playwright Tests](https://github.com/SEU_USUARIO/qa-playwright-saucedemo-login/actions/workflows/playwright.yml/badge.svg)
+![Playwright Tests](https://github.com/dansousa19/qa-playwright-saucedemo-login/actions/workflows/playwright.yml/badge.svg)
 
 Automação E2E de **login e navegação** usando **Playwright + TypeScript**, com Page Object Model, massa de dados separada e pipeline de CI/CD via GitHub Actions.
 
@@ -79,7 +79,7 @@ qa-playwright-saucedemo-login/
 ## 🚀 Como instalar
 
 ```bash
-git clone https://github.com/SEU_USUARIO/qa-playwright-saucedemo-login.git
+git clone https://github.com/dansousa19/qa-playwright-saucedemo-login.git
 cd qa-playwright-saucedemo-login
 npm install
 npm run install:browsers
